@@ -1,0 +1,74 @@
+
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #071426,
+        #0B1D35,
+        #102747
+    );
+    color: #EAF2FF;
+}
+
+.block-container {
+    padding-top: 2.5rem;
+}
+
+[data-testid="stSidebar"] {
+    background: #09182c;
+    border-right: 1px solid #1b3555;
+}
+
+.main-title {
+    font-size: 40px;
+    font-weight: 800;
+    color: #DBEAFE;
+    text-shadow: 0 4px 20px rgba(59,130,246,0.35);
+}
+
+.subtitle {
+    color: #94A3B8;
+    font-size: 16px;
+}
+
+.section-title {
+    font-size: 23px;
+    font-weight: 700;
+    color: #93C5FD;
+}
+
+div[data-testid="stMetric"]:hover {
+    background: linear-gradient(135deg, #2563EB, #3B82F6);
+    color: white;
+    border: 1px solid #60A5FA;
+    border-radius: 12px;
+    font-weight: 700;
+    padding: 12px 22px;
+    transition: all 0.3s ease;
+}
+
+div.stButton > button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(59,130,246,0.35);
+    color: white;
+}
+
+.stTextArea textarea {
+    background: #10243D !important;
+    color: #EAF2FF !important;
+    border: 1px solid #29496D !important;
+    border-radius: 14px !important;
+}
+
+[data-testid="stExpander"] {
+    background: #10243D;
+    border: 1px solid #29496D;
+    border-radius: 12px;
+}
+
+hr {
+    border-color: #29496D;
+}
+
+* {
+    transition-duration: 0.2s;
+}
