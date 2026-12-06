@@ -42,13 +42,7 @@ Smart-Text-Analyzer/
 ├── style.css
 ├── requirements.txt
 └── README.md
-```
-
-
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
+``
 
 2. Navigate to the project folder:
 
@@ -58,11 +52,10 @@ cd Smart-Text-Analyzer
 
 3. Install the required libraries:
 
-```bash
 pip install -r requirements.txt
 
 
-## 🎯 Learning Outcomes
+#  Learning Outcomes
 
 - Practical implementation of NLP concepts.
 - Text preprocessing using NLTK.
@@ -78,4 +71,4 @@ pip install -r requirements.txt
 
 ---
 
-⭐ If you find this project useful, feel free to star the repository!
+⭐ If you find this project useful, feel free to star the repo
